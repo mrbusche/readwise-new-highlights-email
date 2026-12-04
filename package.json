@@ -13,11 +13,11 @@
   },
   "dependencies": {
     "dotenv": "18.0.10",
-    "nodemailer": "10.6.1"
+    "nodemailer": "10.6.3"
   },
   "devDependencies": {
-    "oxfmt": "0.80.0",
-    "oxlint": "1.95.0"
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0"
   },
   "packageManager": "yarn@4.19.0"
 }
