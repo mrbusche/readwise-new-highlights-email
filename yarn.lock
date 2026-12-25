@@ -280,10 +280,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"nodemailer@npm:10.6.7":
-  version: 10.6.7
-  resolution: "nodemailer@npm:10.6.7"
-  checksum: 10c0/1934eda4d79a7c0767ef2a964bcd312eb1d38e578da4e29500935b029b5e146d7e8eb995f64b2305bae92156a063603d80b176ab352e355d31d5e45580851b06
+"nodemailer@npm:11.2.0":
+  version: 11.2.0
+  resolution: "nodemailer@npm:11.2.0"
+  checksum: 10c0/7a08944773bbac1ee73d0650349fd2386b6e2b5aa89c72e33c4fe78649119fafb9142882c1f0ab27c7602b25de977dcee577a1fcc8538ebc2ec19ed6a48bc17e
   languageName: node
   linkType: hard
 
@@ -448,7 +448,7 @@ __metadata:
   resolution: "readwise-new-highlights-email@workspace:."
   dependencies:
     dotenv: "npm:18.0.10"
-    nodemailer: "npm:10.6.7"
+    nodemailer: "npm:11.2.0"
     oxfmt: "npm:0.83.0"
     oxlint: "npm:1.98.0"
   languageName: unknown
